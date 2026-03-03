@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+/* home logo-button */
+
+.home-img {
+    height: 750px;
+    background-image: url("home-img.jpg");
+    background-size: cover;
+}
+
+.shadow {
+    height: 750px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.box {
+    display: flex;
+}
+
+.netflix-logo {
+    width: 78%;
+}
+
+.logo {
+    height: 90px;
+    width: 250px;
+    background-image: url("Netflix_Logo_PMS.png");
+    background-size: cover;
+    margin-left: 7rem;
+}
+
+.net-lang {
+    margin-top: 2.3rem;
+}
+
+.leng {
+    height: 35px;
+    width: 120px;
+    text-align: center;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 5px;
+}
+
+.leng-one {
+    color: black;
+}
+
+.sign {
+    height: 35px;
+    width: 90px;
+    margin-left: 10px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
+
+/* home massage */
+
+.home-msg {
+    color: white;
+    margin-top: 150px;
+}
+
+.msg-one {
+    display: flex;
+    justify-content: center;
+    font-size: 2.3rem;
+}
+
+.msg-two {
+    display: flex;
+    justify-content: center;
+    font-size: 2.3rem;
+}
+
+.msg-three {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.msg-four {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* email-section */
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.email {
+    height: 60px;
+    width: 400px;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    margin-right: 10px;
+    background-color: transparent;
+    border: 1.5px solid white;
+    padding-left: 10px;
+}
+
+.started {
+    width: 180px;
+    color: white;
+    background-color: red;
+    font-size: 1.5rem;
+    border-radius: 5px;
+}
+
+/* movie section */
+
+.cantainer {
+    margin-top: 5rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    color: white;
+}
+
+.title p{
+    font-size: 30px;
+}
+
+.slider {
+    display: flex;
+    gap: 25px;
+    overflow-x: scroll;
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    position: relative;
+    padding: 15px 12px;
+}
+
+.card img{
+    height: 400px;
+    margin-left: 5px;
+}
+
+.number {
+    position: absolute;
+    bottom: 50px;
+    left: -5px;
+    font-size: 70px;
+}
+
+.title2 p{
+    font-size: 30px;
+    margin-top: 1rem;
+    margin-bottom: 5rem;
+}
+
+.page {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 3rem;
+}
+
+.page-box {
+    height: 200px;
+    width: 25%;
+    background-color: rgb(47, 49, 100);
+    border-radius: 5px;
+    padding-top: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.page-box p{
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: rgb(211, 203, 203);
+}
+
+.title3 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.email-box2 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5rem;
+}
+
+.email2 {
+    height: 60px;
+    width: 70%;
+    color: white;
+    background-color: transparent;
+    border-radius: 5px;
+    border: 1.5px solid white;
+    margin-right: 10px;
+    font-size: 1.3rem;
+    padding-left: 10px;
+}
+
+.started2 {
+    background-color: red;
+    width: 15%;
+    color: white;
+    border-radius: 5px;
+    font-size: 1.5rem;
+}
+
+.foot-panel1 {
+    color: rgb(186, 184, 184);
+    margin-bottom: 3rem;
+}
+
+.foot-panel2 {
+    display: flex;
+    color: rgb(186, 184, 184);
+    margin-bottom: 3rem;
+}
+
+.links {
+    margin-right: 10rem;
+}
+
+.links p{
+    margin-top: 10px;
+}
+
+.leng2 {
+    margin-bottom: 4rem;
+}
+
+.leng2-select {
+    height: 35px;
+    width: 120px;
+    background-color: transparent;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.leng2-one {
+    color: black;
+}
+
+.create {
+    margin-bottom: 3rem;
+    color: rgb(186, 184, 184);
+}
